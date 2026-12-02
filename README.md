@@ -27,10 +27,10 @@ Estudiante de Ingeniería de Sistemas en la Universidad Distrital Francisco Jos�
 ### :zap:  Actividad reciente
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
-2. 💬 Commented on [#17](https://github.com/aguapanela-a/Rodar-Cuentas/pull/17#issuecomment-7302910105) in [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
-3. 💪 Opened PR [#17](undefined) in [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
-4. ❌ Closed PR [#16](undefined) in [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
-5. 💪 Opened PR [#16](undefined) in [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
+2. ⬆️ Pushed undefined commit(s) to [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
+3. ⬆️ Pushed undefined commit(s) to [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
+4. ⬆️ Pushed undefined commit(s) to [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
+5. 💪 Opened PR [#22](undefined) in [aguapanela-a/Rodar-Cuentas](https://github.com/aguapanela-a/Rodar-Cuentas)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_SECTION:last_update-->
